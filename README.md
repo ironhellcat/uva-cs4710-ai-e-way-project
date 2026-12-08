@@ -10,4 +10,4 @@ Requires Python 3.8+. From the project folder:
 
 To list all place names, run `python route.py x y`.
 
-See [HOW_TO_RUN.md](HOW_TO_RUN.md) for file descriptions, limitations and AI use.
+See [HOW_TO_RUN.md](HOW_TO_RUN.md)
