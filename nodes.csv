@@ -64,6 +64,8 @@ Rice_120_w,rice,1,room,226,230
 Rice_130_e,rice,1,room,154,227
 Rice_130_w,rice,1,room,185,227
 Rice_220_e,rice,2,room,260,231
+Rice_224,rice,2,room,226,230
+Rice_232,rice,2,room,185,227
 Rice_442,rice,4,room,228,227
 Rice_elevator,rice,X,elevator,223,208
 Rice_stairs_e,rice,X,stairs,266,189
