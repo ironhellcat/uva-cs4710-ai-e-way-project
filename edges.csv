@@ -1,5 +1,12 @@
 from,to,kind,indoor,accessible,source,measured_seconds
 rice_east,rice_1,hall,1,1,assumed indoor layout,
+rice_east,Rice_120_e,hall,1,1,assumed indoor layout,
+rice_east,Rice_120_w,hall,1,1,assumed indoor layout,
+Rice_120_w,Rice_elevator,hall,1,1,assumed indoor layout,
+Rice_120_e,rice_north,hall,1,1,assumed indoor layout,
+Rice_120_w,Rice_130_e,hall,1,1,assumed indoor layout,
+Rice_130_e,Rice_130_w,hall,1,1,assumed indoor layout,
+Rice_130_w,Rice_stairs_w,hall,1,1,assumed indoor layout,
 rice_west,rice_1,hall,1,1,assumed indoor layout,
 olsson_east,olsson_1,hall,1,0,assumed indoor layout,
 olsson_south,olsson_1,hall,1,1,assumed indoor layout,
